@@ -8,8 +8,9 @@ a = sqrt((x2 - x1)**2 + (y2 - y1)**2)
 b = sqrt((x3 - x2)**2 + (y3 - y2)**2)
 c = sqrt((x1 - x3)**2 + (y1 - y3)**2)
 
-p = (a + b + c)/2
-s = sqrt(p*(p - a)*(p - b)*(p - c))
+pp = (a + b + c)/2
+s = sqrt(pp*(pp - a)*(pp - b)*(pp - c))
+p = a + b + c
 
 print("Периметр: ", f"{p:.2f}")
 print("Площадь: ", f"{s:.2f}")
